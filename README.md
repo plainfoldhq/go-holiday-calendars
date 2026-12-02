@@ -120,7 +120,7 @@ Run it yourself: `go test -v ./...`.
 
 The calendars here are free. Other years and countries are paid data packs from Plainfold:
 
-- World Public Holidays 2000-2050, 156 countries + 61 subdivisions: https://buy.polar.sh/polar_cl_GyNejNT1XIOvB0AyazglLeeinrcYHfdmPngZm1qqqg0?utm_source=github&utm_medium=readme&utm_campaign=H&utm_content=go-holiday-calendars
+- World Public Holidays 2000-2050, 157 countries + 61 subdivisions: https://buy.polar.sh/polar_cl_GyNejNT1XIOvB0AyazglLeeinrcYHfdmPngZm1qqqg0?utm_source=github&utm_medium=readme&utm_campaign=H&utm_content=go-holiday-calendars
 - World Stock Exchange Holidays + Trading Hours 2000-2050, 24 exchanges: https://buy.polar.sh/polar_cl_8VwWMpQhsLCYXsPRdkmYGjbJzuzlHQB9Ul3GC3dlJW7?utm_source=github&utm_medium=readme&utm_campaign=G&utm_content=go-holiday-calendars
 - Currency Settlement Holidays + FX Spot Dates 2000-2050: https://buy.polar.sh/polar_cl_9Rkaup8QpzW7cYaFe9nRx0AEiUSxVLMzYyU1K23uuVP?utm_source=github&utm_medium=readme&utm_campaign=Q&utm_content=go-holiday-calendars
 
